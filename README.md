@@ -59,6 +59,11 @@ O perfil de cada pessoa é definido pelo grupo no console do Firebase. O usuári
 
 ## Prints das telas
 
+**Vídeo da demonstração:** https://youtu.be/1HWuqU9LglY  
+**Slides da apresentação:** [docs/slides.pdf](docs/slides.pdf)  
+**Checklist CORE:** [docs/checklist-core.docx](docs/checklist-core.docx)  
+**APK de debug:** aba [Releases](https://github.com/pollyana-valverde/manutec-chamados/releases) (v1.0)
+
 | | | |
 |---|---|---|
 | ![Login](docs/prints/01-login.png) Login | ![Cadastro](docs/prints/02-cadastro.png) Cadastro | ![Home do operador](docs/prints/03-operador-home.png) Home do operador |
